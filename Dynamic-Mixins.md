@@ -64,7 +64,7 @@ We don't provide any equivalent for `@Accessor` and `@Invoker`. Instead, we prov
 
 ## Remapping
 
-Unless in older CT version, in CT 3+, you do not have to worry about remapping _anything_. This applies not only to types/methods/fields for dynamic Mixins, but also to property access during runtime as well! This means that in your `attach` callbacks (and anywhere else you use MC classes), you do not have to use mapped property name (although you can; they will still work). 
+Unlike in older CT versions, in CT 3.0+, you do not have to worry about remapping _anything_. This applies not only to types/methods/fields for dynamic Mixins, but also to property access during runtime as well! This means that in your `attach` callbacks (and anywhere else you use MC classes), you do not have to use mapped property name (although you can; they will still work). 
 
 ## Provided API
 
