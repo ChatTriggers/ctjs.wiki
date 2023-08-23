@@ -40,7 +40,7 @@ At this point we've injected into the `ChatHud` class, but we don't actually do 
 // index.js
 import { chatHud_modifyChatOffset } from './mixins.js';
 
-chatHud.modifyChatOffset.attach(() => 50);
+chatHud_modifyChatOffset.attach(() => 50);
 ```
 
 After we import it, we call `attach` and pass in our function. This will be called when our injection fires, and whatever we return will be returned by the Mixin. Note that you can call `.attach` again at a later point to change the Mixin's behavior. This Mixin in particular changes the offset of the `ChatHud` from 4 pixels to 50. If you start the game, you should see something similar to this:
